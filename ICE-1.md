@@ -1,5 +1,6 @@
 Please complete the below installations.
 1. GitHub Desktop and Git shell
+![](https://github.com/maxumkc/demo/blob/master/Screenshot%20from%202018-01-18%2009-07-39.png)
 2. Zen Hub Plugin
 3. IDE
 a. IntelliJ
